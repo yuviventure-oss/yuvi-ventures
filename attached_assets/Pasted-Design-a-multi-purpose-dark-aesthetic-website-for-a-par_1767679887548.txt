@@ -1,0 +1,64 @@
+Design a multi-purpose, dark-aesthetic website for a parent company named Yuvi Ventures, which hosts multiple premium brand divisions — including Yuvi Marketing (a creative advertising agency) and Yuvi Vita (a custom-labeled premium packaged drinking water brand).
+
+🌑 Overall Visual Theme:
+Modern, high-contrast, dark mode aesthetic with futuristic elements. Use deep navy or charcoal backgrounds (#0e0e0e or #121212), accented with Teal (#0D9488), Royal Blue (#1E3A8A), and touches of Amber/Gold (#F59E0B) for highlights. Fonts should be sleek and minimal, like Poppins, Montserrat, or Helvetica Neue.
+
+💡 Site Identity & Moodboard Keywords:
+Minimalist — Premium — Clean Lines — Ambient Glow — Energetic — Futuristic — Modern Type
+
+🧠 About the Company Section:
+"Yuvi Ventures is a multi-disciplinary parent company committed to building meaningful, modern brands that connect with culture, wellness, and innovation. We serve as the foundation and fuel behind ventures that define industries — from creative marketing to lifestyle-focused consumer goods."
+
+🏢 Divisions Highlight Section:
+Create stylish cards or tiles for each division:
+
+Yuvi Marketing
+Tagline: “Where brands gain momentum.”
+Services: Brand Strategy, Creative Direction, Digital Marketing, Content, Campaigns
+Visual: Hover animation or gradient background of deep dark navy + amber
+Yuvi Vita
+Tagline: “Nature’s essence. Your identity.”
+Description: Custom-branded premium drinking water for businesses, events, and wellness spaces.
+Visual: Water ripple animation / cool-tone gradients in teal
+🧭 Navigation Sections:
+
+Home
+About Yuvi Ventures
+Divisions (Dropdown: Yuvi Marketing, Yuvi Vita, [Future Divisions])
+Projects / Portfolio
+Contact
+Careers (Optional)
+🌐 Homepage Hero Section:
+
+Bold headline:
+“Multi-Ventures. One Vision.”
+
+Subheading:
+“Bringing premium, purpose-driven brands to life.”
+
+Background:
+Dark full-width video, subtle wave motion or particle animation
+
+CTA Button Styles:
+“Explore Our Divisions” / “Get in Touch” — glowing hover effect with teal/amber outline
+
+⚙️ Technical Design Notes:
+
+Use a responsive layout for mobile and desktop
+Include scroll-based animations or fades (e.g., divisions slide in as you scroll down)
+Fixed top navbar with glassmorphism effect
+Modern scroll indicator / smooth page transitions
+High-quality visuals with light ambient shadows
+Optional footer: Include LinkedIn, Instagram icons (colored when hovered)
+📂 Optional Add-ons for UX/UI:
+
+Custom cursor (glowing dot or subtle neon effect)
+Mouse hover interactions on cards or hero sections
+Chat bubble (dark style) for client inquiries
+Embed PDF deck / pitch for partners
+Client testimonials in sliding carousel
+✒️ Fonts & Typography Style Guide:
+
+Headings: Poppins Bold / Montserrat Semi-Bold (white or accent-colored)
+Body Text: Roboto / Helvetica Neue (Muted gray #B0B0B0 or white)
+Line spacing: 1.5 for readability on dark backgrounds
